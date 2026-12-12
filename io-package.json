@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "shelly",
-    "version": "12.1.2",
+    "version": "12.1.3-htg3.0",
     "news": {
       "12.1.2": {
         "en": "Power units corrected for Top AC Portable EV Charger (topacportableevcharger) (#1702)",

@@ -238,6 +238,10 @@ See [documentation (en)](https://github.com/iobroker-community-adapters/ioBroker
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Apropo1710) Sporadic "Wrong http username or http password" errors of battery powered devices (e.g. H&T Gen3) right after waking up should no longer appear (refers to #1097)
+
 ### 12.1.2 (2026-11-13)
 
 - (mcm1957) Power units corrected for Top AC Portable EV Charger (topacportableevcharger) (#1702)
